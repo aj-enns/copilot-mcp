@@ -1,7 +1,7 @@
 # Book Database MCP Server
 
 > [!NOTE]
-> This is a small MCP (Model Context Protocol) demo server used during the GitHub Copilot Agents and MCP training sessions. It used by a demo explained in the [copilot-agent-and-mcp](https://github.com/ps-copilot-sandbox/copilot-agent-and-mcp) repository.
+> This is a small MCP (Model Context Protocol) demo server used during the GitHub Copilot Agents and MCP training sessions. It used by a demo explained in the [copilot-agent-and-mcp](https://github.com/aj-enns/copilot-agent-and-mcp) repository.
 
 ## Functional
 
@@ -63,7 +63,7 @@ When running successfully you should see an informational message on stderr simi
 Book database MCP Server running on stdio
 ```
 
-You don't need to start the server manually during the demo as it will be started by the [MCP server configuration in the webapp demo repository](https://github.com/ps-copilot-sandbox/copilot-agent-and-mcp/blob/sparlant/update-demo-workshop-instructions/.vscode/mcp.json).
+You don't need to start the server manually during the demo as it will be started by the [MCP server configuration in the webapp demo repository](https://github.com/aj-enns/copilot-agent-and-mcp/blob/sparlant/update-demo-workshop-instructions/.vscode/mcp.json).
 
 ## Usage examples
 
